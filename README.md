@@ -1,6 +1,12 @@
 # The New Hire
 ### Onboard an AI agent the way an ops pro onboards a person.
 
+## ▶️ Watch the video
+
+[![Watch The New Hire video on YouTube](https://i.ytimg.com/vi/o-ScMV-YtIQ/hqdefault.jpg)](https://youtu.be/o-ScMV-YtIQ)
+
+[Watch on YouTube](https://youtu.be/o-ScMV-YtIQ)
+
 ## What this repo contains
 
 This repository is a complete self-paced workshop that guides non-technical operations professionals through building a local AI support-triage agent.
